@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+window.addEventListener('error',e=>{window.err=(window.err||'')+e.message+'@'+e.filename+':'+e.lineno+'\n'});
+window.addEventListener('unhandledrejection',e=>{window.err=(window.err||'')+String(e.reason&&e.reason.stack||e.reason)+'\n'});
+import('./main.js').catch(e=>{window.err=String(e.stack||e)});
+</script>
