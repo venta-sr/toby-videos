@@ -11,17 +11,15 @@ Latin script, never Devanagari), in simple normal language.
 - Videos live in this public repo; Windsor fetches them from
   `https://raw.githubusercontent.com/venta-sr/toby-videos/main/<path>`.
 - Audience: USA. Everything in English, set in the US. Never mention India.
-- Main character: Toby (backwards red cap, orange hoodie, brown hair puffs). Always drawn by
-  `pipeline/make_short.py`; never change his look.
-- Voice: Kokoro `am_michael`, speed 1.12, 0.16 s gaps (handled by the pipeline).
-- Watermark: `assets/toby_watermark.png`, top-left (handled by the pipeline).
+- Main character: Toby (backwards red cap, orange hoodie, brown hair puffs), plus the recurring
+  cast (Chad, Mia, Mom, Mr. Grumble...). Every video is made ONLY with the 2D card engine in
+  `engine/` (follow `engine/README.md` step by step). Never draw Toby any other way, never 3D.
+- Voice: Kokoro `am_michael`, speed 1.12, 0.16 s gaps, tags change speed/volume only.
+- Watermark: `assets/toby_watermark.png`, top-left, as in `engine/README.md` step 10.
 
 ## Setup in a fresh session
 
-```
-pip install -q --break-system-packages kokoro-onnx soundfile cairocffi
-python3 -I pipeline/make_short.py <script.json> <out.mp4>   # downloads the voice model on first run
-```
+Follow "One-time setup" in `engine/README.md`.
 
 ## Upload slots (IST, = US Eastern 7am-9pm)
 
@@ -42,11 +40,12 @@ Check `notes/learnings.md` first: if it lists better slots, use those.
 2. Pick 8 to 10 topics (never fewer than 8). Every one must pass all three: tied to something
    trending or a proven high-view theme from the channel, relatable to US teens, and a funny or
    dramatic twist Toby can tell first-person. Drop weak ones; do not pad.
-3. Write each script as JSON (format at top of `pipeline/make_short.py`): 6-10 scenes,
-   25-45 seconds, first line is a shocking hook, Toby speaks first person, last line ends with
-   "Follow for more" or "Follow for part two". Mix emotions and backgrounds.
-4. Render each to `videos/YYYY-MM-DD/NN.mp4` (date = IST date of the run). Look at one still from
-   each (ffmpeg -ss 5) before keeping it. Max 100 MB per file.
+3. For each topic follow `engine/README.md` steps 1-10: tagged.txt script (45-60 s, hook first,
+   twist, ending "Follow for more of my crazy life."), voice, timing, shots in main.js, still check,
+   render, music/SFX, captions, final MP4 with watermark. Save the episode files in
+   `engine/episodes/<date>-<slug>/`.
+4. Copy each final MP4 to `videos/YYYY-MM-DD/NN.mp4` (date = IST date of the run). Look at about
+   10 stills from each before keeping it. Max 100 MB per file.
 5. Write `videos/YYYY-MM-DD/plan.json`: for each video: file, slot (ISO with +05:30), YouTube title
    (ONE best title, under 70 chars, ends with #shorts), YouTube description (sections: hook line,
    story summary, "Original content" disclaimer, copyright notice, keywords, 3-5 hashtags),
