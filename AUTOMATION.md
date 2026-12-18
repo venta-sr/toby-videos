@@ -21,12 +21,15 @@ Latin script, never Devanagari), in simple normal language.
 
 Follow "One-time setup" in `engine/README.md`.
 
-## Upload slots (IST, = US Eastern 7am-9pm)
+## Upload slots (IST) - 5 videos a day on Instagram
 
-17:30, 19:30, 21:30, 23:30, 01:30, 03:30, 05:30, 07:30 (the last four are the next calendar day).
-For a 9th and 10th video use 18:30 and 22:30. Never schedule a slot that is less than
-20 minutes away; if approval comes late, drop the passed slots or move videos to later free slots.
-Check `notes/learnings.md` first: if it lists better slots, use those.
+Owner's rule (2026-12-18): 5 Instagram Reels every day, each at its own US-friendly time, posted by
+one-shot scheduled tasks (Instagram's API cannot schedule). YouTube is uploaded manually by the owner.
+
+17:30 (7am ET), 21:30 (11am ET), 01:30 (3pm ET), 04:30 (6pm ET), 07:30 (9pm ET).
+The last three are the next calendar day. Never schedule a slot less than 20 minutes away; if a
+slot has passed, use the next free one. If more than 5 videos are ready, the extra ones go into the
+next day's free slots.
 
 ## Daily run (about 13:36 IST)
 
